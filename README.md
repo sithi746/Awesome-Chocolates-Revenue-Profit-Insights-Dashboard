@@ -12,14 +12,13 @@ The project demonstrates how raw sales data can be transformed into an interacti
 ## Tech Stack
 
 The dashboard was developed using the following tools and technologies:
-
-📊 Power BI Desktop – Main platform used to build the interactive dashboard.
-🔄 Power Query – Used for data cleaning, transformation, and preparation.
-🧠 DAX (Data Analysis Expressions) – Used to create calculated measures, KPIs, profit percentages, and Month-over-Month calculations.
-🗂️ Data Modeling – Used to organize the data and establish relationships required for analysis.
-🔖 Power BI Bookmarks – Used to create interactive navigation between different analytical views such as Profit, Costs, Sales, Shipments, and Boxes.
-📈 Data Visualization – KPI cards, line/area charts, column charts, maps, gauges, and tables.
-🗺️ Geographical Analysis – Used to visualize sales, profit, boxes, and shipment performance across different geographical locations.
+ Power BI Desktop – Main platform used to build the interactive dashboard.
+ Power Query – Used for data cleaning, transformation, and preparation.
+ DAX (Data Analysis Expressions) – Used to create calculated measures, KPIs, profit percentages, and Month-over-Month calculations.
+ Data Modeling – Used to organize the data and establish relationships required for analysis.
+ Power BI Bookmarks – Used to create interactive navigation between different analytical views such as Profit, Costs, Sales, Shipments, and Boxes.
+ Data Visualization – KPI cards, line/area charts, column charts, maps, gauges, and tables.
+ Geographical Analysis – Used to visualize sales, profit, boxes, and shipment performance across different geographical locations.
 
  ## Data Source
 The project uses an Awesome Chocolates sales dataset containing transactional and business performance information related to chocolate products.
@@ -52,7 +51,6 @@ Which products generate the highest sales?
 Which products have the highest profit margins?
 Which products contribute the most to shipments and boxes sold?
 How are sales and profit distributed geographically?
-Are costs increasing or decreasing?
 Which products may require additional attention?
 
 The objective of this dashboard is to convert the underlying sales data into an easy-to-understand interactive analytical solution.
