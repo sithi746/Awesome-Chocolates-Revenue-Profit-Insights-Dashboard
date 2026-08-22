@@ -13,11 +13,17 @@ The project demonstrates how raw sales data can be transformed into an interacti
 
 The dashboard was developed using the following tools and technologies:
  Power BI Desktop – Main platform used to build the interactive dashboard.
+ 
  Power Query – Used for data cleaning, transformation, and preparation.
+ 
  DAX (Data Analysis Expressions) – Used to create calculated measures, KPIs, profit percentages, and Month-over-Month calculations.
+ 
  Data Modeling – Used to organize the data and establish relationships required for analysis.
+ 
  Power BI Bookmarks – Used to create interactive navigation between different analytical views such as Profit, Costs, Sales, Shipments, and Boxes.
+ 
  Data Visualization – KPI cards, line/area charts, column charts, maps, gauges, and tables.
+ 
  Geographical Analysis – Used to visualize sales, profit, boxes, and shipment performance across different geographical locations.
 
  ## Data Source
@@ -70,12 +76,19 @@ Provide interactive navigation using Power BI bookmarks.
 
 📊 Walkthrough of Key Visuals:
 KPI Cards – Track sales, profit, costs, boxes, and shipments.
+
 MoM Analysis – Monitor monthly performance changes.
+
 Monthly Performance Analysis – Tracks Sales, Profit, Costs, Boxes, and Shipments by Start of Month.
+
 Profit % Gauge – Shows overall profitability.
+
 Bookmark Navigation – Switch between Product Performance and Salesperson Performance views.
+
 Shipment Analysis – Highlights shipment volume distribution.
+
 Geographical Analysis – Compares sales, profit, boxes, and shipments by location.
+
 Product Performance – Compares product sales, profit, profit %, and LBS %.
 
 ## Dashboard Preview
@@ -83,11 +96,18 @@ Product Performance – Compares product sales, profit, profit %, and LBS %.
 
 ## Business Impact & Insights
 Revenue Performance: Generated $34M in total sales, providing a clear view of overall business performance.
+
 Profitability: Achieved $21M in total profit, helping identify the business's overall profit contribution.
+
 Sales Volume: Analyzed 2M+ boxes sold to understand product demand and sales volume.
+
 Logistics: Tracked 6K+ shipments to evaluate shipment activity and operational scale.
+
 Product Optimization: Compared sales, profit, and profit % across products to identify high-performing and low-performing products.
+
 Monthly Performance: Used Start of Month and MoM analysis to identify changes and trends in sales, profit, costs, boxes, and shipments.
+
 Salesforce Performance: Compared salesperson-level performance to identify top contributors and performance gaps.
+
 Interactive Analysis: Used bookmark navigation to switch between Product Performance and Salesperson Performance views for faster business analysis.
 
