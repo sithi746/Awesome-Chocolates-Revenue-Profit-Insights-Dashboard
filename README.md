@@ -81,5 +81,15 @@ Geographical Analysis – Compares sales, profit, boxes, and shipments by locati
 Product Performance – Compares product sales, profit, profit %, and LBS %.
 
 ## Dashboard Preview
-![Awesome Chocolates Revenue & Profit Insights Dashboard](images/dashboard-preview.png)
+![Awesome Chocolates Revenue & Profit Insights Dashboard](https://github.com/sithi746/Awesome-Chocolates-Revenue-Profit-Insights-Dashboard/blob/main/ac-Revenue%20%26%20Profit%20Insights%20Dashboard.png)
+
+## Business Impact & Insights
+Revenue Performance: Generated $34M in total sales, providing a clear view of overall business performance.
+Profitability: Achieved $21M in total profit, helping identify the business's overall profit contribution.
+Sales Volume: Analyzed 2M+ boxes sold to understand product demand and sales volume.
+Logistics: Tracked 6K+ shipments to evaluate shipment activity and operational scale.
+Product Optimization: Compared sales, profit, and profit % across products to identify high-performing and low-performing products.
+Monthly Performance: Used Start of Month and MoM analysis to identify changes and trends in sales, profit, costs, boxes, and shipments.
+Salesforce Performance: Compared salesperson-level performance to identify top contributors and performance gaps.
+Interactive Analysis: Used bookmark navigation to switch between Product Performance and Salesperson Performance views for faster business analysis.
 
